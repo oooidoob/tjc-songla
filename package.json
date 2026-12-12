@@ -1,0 +1,12 @@
+{
+  "name": "tjc-hymnal-songla",
+  "version": "1.0.0",
+  "description": "詩熟能詳・真耶穌教會讚美詩猜歌王（支援跨手機即時連線對戰與團契主持模式）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
